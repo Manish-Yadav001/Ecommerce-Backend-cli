@@ -2,8 +2,8 @@
     <session-factory>
         <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
         <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/Ecommerce_db</property>
-        <property name="hibernate.connection.username">root</property>
-        <property name="hibernate.connection.password">Manish@123</property>
+        <property name="hibernate.connection.username">Demo_root</property>
+        <property name="hibernate.connection.password">Your_Password</property>
 
         <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
 
